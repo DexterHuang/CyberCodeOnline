@@ -16,6 +16,17 @@ Please send your feedback to my Discord or email me directly.
 
 ## Updates
 
+### 0.1904
+
+- **Christmas (12/01 to 12/31)**:
+    - Added the `Jingle Hop` event game,Hop across the Christmas street, dodge delivery bots and the present train, and reach milestones to secure higher reward tiers.
+    - Play it from `CyberSanta` with a `Jingle Hop Pass`, found from AFK bot farming and dungeon chests.
+    - Collect `FrostByte Shard` from AFK bot farming and dungeon chests, and exchange it with `CyberSanta` for event items.
+    - Early party contributors get up to a 15% discount, and top-ups receive bonus items.
+    - Added the `Evergreen Lights` donation frame, available during the event.
+- Redesigned the promotions pop-up with clearer event and offer pages, including a guide to referral bonuses.
+- Improved dungeon reliability when moving into a new dungeon, this may resolve issue where player can very rarely get kicked from dungeons unexpectedly.
+
 ### 0.1903
 
 - **Thanksgiving (11/01 to 11/30)**:
