@@ -26,8 +26,6 @@ If you have equipment with the **bargain** stat, you will get a better deal.
 
 If you want to sell something to the Weaponsmith, you will need to open your inventory, click on any item you wish to sell and choose the Sell option. For some items, it may be more worth it to sell them at the player market.
 
-You can repair your items here too. You lose durability the more you use your equipment. It costs very little to repair them to mint condition, so be sure to repair frequently as needed.
-
 ## Trinoky Mart  
 ![Trinoky Mart](/resources/mobile-tutorial/TrinokyMart.png)  
 Here you can buy medical items with BTC. Prices are completely separate from the player market, so be sure to check both!  
