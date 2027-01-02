@@ -16,6 +16,20 @@ Please send your feedback to my Discord or email me directly.
 
 ## Updates
 
+### 0.1906
+
+- **New Year (01/01 to 01/31)**:
+    - Added the `CyberSnek` donation frame, available during the event.
+    - Early party and calibration contributors get up to a 15% discount.
+    - Exchange `New Year Token` with `Flare` for an `Event Skip Voucher`, which takes 10% off a `Global Time Skip`.
+    - `Midnight Extraction` now steers by following your finger, for more direct control.
+- Private messages now show player avatars on donation frames that support them.
+- Improved `Vice Heat` profile and `Midnight Extraction` display on iOS.
+    - Added the `Midnight Extraction` event game, upgrade your weapons, and take down bosses to secure higher reward tiers.
+    - Play it from `Flare` at the `Helipad` with an `Extraction Flight Pass`
+    - `Extraction Flight Pass` now drops more often from AFK bot farming and dungeon chests, and can also be found by scavenging.
+- Added the new `Chip Installation` minigame.
+
 ### 0.1904
 
 - **Christmas (12/01 to 12/31)**:
